@@ -13,7 +13,7 @@ print("hello from day2")
 name="ADAM"
 
 for letter in name:
-    print("G")
+    print("Give me a"+)
 
 
 
