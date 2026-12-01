@@ -10,8 +10,7 @@ print("hello from day2")
 
 ########################################################################
 # Task 2:
-for letter in "supercalifragilisticexpialidocious":
-    print(letter)
+
 
 
 
