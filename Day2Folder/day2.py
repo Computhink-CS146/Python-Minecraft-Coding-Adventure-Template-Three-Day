@@ -12,6 +12,9 @@ print("hello from day2")
 # Task 2:
 name="ADAM"
 
+for letter in name:
+    print
+
 
 
 ########################################################################
