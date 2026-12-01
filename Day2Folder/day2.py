@@ -12,16 +12,18 @@ print("hello from day2")
 # Task 2:
 name="ADAM"
 
-for letter in name:
-    print("Give me a "+ letter+"!")
+# for letter in name:
+    # print("Give me a "+ letter+"!")
 
-print("who is the best?")
-print(name)
+# 
+# print("who is the best?")
+# print(name)
 
 
 ########################################################################
 # Task 3:
-
+for counter in range(10):
+    print(counter)
 
 
 ########################################################################
