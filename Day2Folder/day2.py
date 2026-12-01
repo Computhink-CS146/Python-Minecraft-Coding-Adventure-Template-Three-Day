@@ -22,7 +22,7 @@ name="ADAM"
 
 ########################################################################
 # Task 3:
-for count in range(2,33,2):
+for count in range(50,0,-1):
     print(count)
 
 
