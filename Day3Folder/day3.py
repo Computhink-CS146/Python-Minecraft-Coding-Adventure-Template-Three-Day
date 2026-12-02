@@ -51,7 +51,8 @@ password=supercalifragilisticexpialidocious
 answer=input("what is the password")
 if(answer==password):
     print("pass")
-else
+else:
+    print(get lost)
 
 
 
