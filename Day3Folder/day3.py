@@ -39,7 +39,7 @@ print("hello from day3")
 ########################################################################
 # Task 5:
 name=input("what is your name?")
-no_of_pens=("how many pens")
+no_of_pens=input("how many pens do u want to buy?")
 
 
 
