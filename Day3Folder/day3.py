@@ -18,9 +18,9 @@ print("hello from day3")
 # 
 # myname=input("What is your name?")
 # mytitle=input("What is your title?")
-mycommand=input("What is your command?")
+# mycommand=input("What is your command?")
 
-print(mytitle+" "+myname+" commands the villagers to "+mycommand)
+# print(mytitle+" "+myname+" commands the villagers to "+mycommand)
 
 
 ########################################################################
