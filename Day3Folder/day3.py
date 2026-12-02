@@ -16,7 +16,8 @@ print("hello from day3")
 ########################################################################
 # Task 2:
 myname=input("What is your name?")
-mytitle=input("")
+mytitle=input("What is your title?")
+my
 
 ########################################################################
 # Task 3:
