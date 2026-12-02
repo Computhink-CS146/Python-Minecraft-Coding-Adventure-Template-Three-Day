@@ -9,7 +9,7 @@ number=3
 
 for i in range (3, 37, 3):
     print(counter, "x", number, "=",i)
-    counter+
+    counter=counter+1
 
 
 
