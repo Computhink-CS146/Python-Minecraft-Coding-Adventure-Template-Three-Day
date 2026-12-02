@@ -15,8 +15,9 @@ print("hello from day3")
 
 ########################################################################
 # Task 2:
-myname=input("What is your name?")
-mytitle=input("What is your title?")
+# 
+# myname=input("What is your name?")
+# mytitle=input("What is your title?")
 mycommand=input("What is your command?")
 
 print(mytitle+" "+myname+" commands the villagers to "+mycommand)
