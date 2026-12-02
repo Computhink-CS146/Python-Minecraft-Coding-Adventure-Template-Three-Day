@@ -33,10 +33,12 @@ print("hello from day3")
 # number1 = input("give me a number")
 # number2 = input("give me another number")
 # answer = int(number1)+int(number2)
-print("the addition of the numbers is "+str(answer) )
+# 
+# print("the addition of the numbers is "+str(answer) )
 
 ########################################################################
 # Task 5:
+
 
 
 
