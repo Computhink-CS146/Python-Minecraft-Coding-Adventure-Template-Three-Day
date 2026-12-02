@@ -49,7 +49,8 @@ print("hello from day3")
 # Task 6:
 password=supercalifragilisticexpialidocious
 answer=input("what is the password")
-if(answer==)
+if(answer==password)
+    
 
 
 
