@@ -7,7 +7,7 @@ print("hello from day3")
 
 
 for i in range (3, 37, 3):
-    print(counter, "x" i)
+    print(counter, "x", i)
 
 
 
