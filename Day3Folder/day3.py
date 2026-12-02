@@ -38,16 +38,17 @@ print("hello from day3")
 
 ########################################################################
 # Task 5:
-name=input("what is your name?")
-no_of_pens=input("how many pens do u want to buy?")
-total=int(no_of_pens)* 0.8
-print("your total is $"+str(total) )
+# name=input("what is your name?")
+# no_of_pens=input("how many pens do u want to buy?")
+# total=int(no_of_pens)* 0.8
+# print("your total is $"+str(total) )
 
 
 
 ########################################################################
 # Task 6:
 password=supercalifragilisticexpialidocious
+
 
 
 
