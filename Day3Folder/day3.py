@@ -50,7 +50,8 @@ print("hello from day3")
 password=supercalifragilisticexpialidocious
 answer=input("what is the password")
 if(answer==password):
-    print("")
+    print("pass")
+else
 
 
 
