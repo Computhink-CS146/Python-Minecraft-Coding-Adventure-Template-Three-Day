@@ -47,6 +47,8 @@ print("your total is $"+str(total) )
 
 ########################################################################
 # Task 6:
+password=supercalifragilisticexpialidocious
+
 
 
 
