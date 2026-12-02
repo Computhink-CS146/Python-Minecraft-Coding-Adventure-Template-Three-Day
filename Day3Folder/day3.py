@@ -30,7 +30,7 @@ print(mytitle+" "+myname+" commands the villagers to "+mycommand)
 ########################################################################
 # Task 4:
 number1 = input("give me a number")
-
+number2 + input"
 
 ########################################################################
 # Task 5:
