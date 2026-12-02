@@ -52,7 +52,7 @@ answer=input("what is the password")
 if(answer==password):
     print("pass")
 else:
-    print(get lost)
+    print("get lost")
 
 
 
