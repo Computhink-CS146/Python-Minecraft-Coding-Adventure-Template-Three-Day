@@ -32,7 +32,7 @@ print(mytitle+" "+myname+" commands the villagers to "+mycommand)
 number1 = input("give me a number")
 number2 + input("give me another number")
 answer = number1+number2
-print(the )
+print("the addition of the numbers is ")
 
 ########################################################################
 # Task 5:
